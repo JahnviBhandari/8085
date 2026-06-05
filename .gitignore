@@ -1,0 +1,34 @@
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+
+# Build folders
+build/
+build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Qt generated
+ui_*.h
+moc_*.cpp
+moc_predefs.h
+qrc_*.cpp
+
+# Compiler
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
